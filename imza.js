@@ -4,7 +4,7 @@
 // altı çizilmez ve rengi değişmez, yalnızca üzerine gelince altçizgi belirir.
 (function () {
   var AD = 'Kapsayıcı Almanca';
-  var SURUM = '1.1';
+  var SURUM = '1.2';
   var YAZAR = 'bbasaran';
   var YAZAR_URL = 'https://bbasaran.net';
 
